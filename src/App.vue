@@ -17,6 +17,7 @@ import ContactSection from './components/ContactSection.vue'
 import TheFooter from './components/TheFooter.vue'
 import ArtworkViewer from './components/ArtworkViewer.vue'
 import WhatsappFab from './components/WhatsappFab.vue'
+import ScrollCue from './components/ScrollCue.vue'
 
 /* All in-page anchors glide through Lenis instead of jumping. */
 const onAnchorClick = (e) => {
@@ -84,5 +85,6 @@ onUnmounted(() => {
   <TheFooter />
 
   <WhatsappFab />
+  <ScrollCue />
   <ArtworkViewer v-if="ui.viewer.open" />
 </template>

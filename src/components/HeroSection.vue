@@ -105,10 +105,6 @@ onUnmounted(() => ctx?.revert())
           </a>
         </div>
       </div>
-
-      <a href="#statement" class="hero-scroll label fade" style="--d: 1100ms" aria-label="Scroll down">
-        <span class="scroll-line"></span> Scroll
-      </a>
     </div>
   </section>
 </template>
@@ -250,36 +246,6 @@ onUnmounted(() => ctx?.revert())
   gap: 0.75rem;
 }
 
-.hero-scroll {
-  position: absolute;
-  left: 50%;
-  bottom: 0;
-  display: none;
-  align-items: center;
-  gap: 0.6rem;
-}
-
-.scroll-line {
-  width: 1px;
-  height: 28px;
-  background: var(--line-strong);
-  position: relative;
-  overflow: hidden;
-}
-
-.scroll-line::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: var(--fg);
-  animation: scroll-line 2.2s var(--ease-in-out) infinite;
-}
-
-@keyframes scroll-line {
-  0% { transform: translateY(-100%); }
-  60%, 100% { transform: translateY(100%); }
-}
-
 /* Simple fades for the supporting copy */
 .fade {
   display: inline-block;
@@ -296,10 +262,6 @@ onUnmounted(() => ctx?.revert())
   transform: none;
 }
 
-.hero-scroll.fade {
-  display: none;
-}
-
 .cta-short {
   display: none;
 }
@@ -308,10 +270,6 @@ onUnmounted(() => ctx?.revert())
   .hero-title :deep(.br-lg) {
     display: none;
   }
-}
-
-@media (min-width: 1100px) {
-  .hero-scroll.fade { display: inline-flex; }
 }
 
 /* ============================================================
